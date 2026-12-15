@@ -53,7 +53,16 @@ The dataset contains 25 illustrative housing records and four columns.
 
 **Target Variable:** Price
 
+## Project Screenshots
+
+### Model Evaluation
+![Model Evaluation](model_evaluation.png)
+
+### Batch Prediction Results
+![Batch Predictions](batch_predictions.png)
+
 ## Model Evaluation Results
+
 
 The model was evaluated using the test dataset.
 
